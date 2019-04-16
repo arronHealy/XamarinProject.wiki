@@ -51,14 +51,3 @@ This project was part of a 3rd year module in GMIT. The aim was to build a cross
 
 <br />
 
-## Application Flow Demo
-
-* MainPage.xaml - xaml.cs
-
-<br />
-
-The Main Page of the application acts as an anchor page to all other parts of application through button links or through the apps toolbar.
-
-<br />
-
-[[https://github.com/arronHealy/XamarinProject/blob/master/xamarinImages/MainPage.png|alt=main page]]
